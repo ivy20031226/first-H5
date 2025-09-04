@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOP论坛 - 寿险领域专业在线学习平台</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        // 配置Tailwind自定义颜色
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#165DFF',
+                        secondary: '#36BFFA',
+                        light: '#E8F3FF',
+                        dark: '#0E2E7B',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover .card-image {
+                transform: scale(1.05);
+            }
+            .parallax {
+                background-attachment: fixed;
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: cover;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-gray-800">
+    <!-- 导航栏 -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-sm shadow-sm transition-all duration-300">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <img src="http://app.toppps.com/app/2509/intra/uploader/20250904020511_M2Hv2.png" alt="TOP论坛logo" class="h-10 md:h-12">
+                <span class="ml-3 text-xl font-bold text-primary hidden sm:block">TOP论坛</span>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#intro" class="text-gray-600 hover:text-primary transition-colors">关于我们</a>
+                <a href="#courses" class="text-gray-600 hover:text-primary transition-colors">课程体系</a>
+                <a href="#free-courses" class="text-gray-600 hover:text-primary transition-colors">免费课程</a>
+                <a href="#download" class="text-gray-600 hover:text-primary transition-colors">下载APP</a>
+            </nav>
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fa fa-bars text-xl"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- 英雄区域 - 带视差效果 -->
+    <section class="relative h-[70vh] flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="http://app.toppps.com/app/2509/intra/uploader/20250904020526_fJzcw.png" 
+                 alt="背景图" 
+                 class="w-full h-full object-cover"
+                 data-parallax>
+            <div class="absolute inset-0 bg-dark/40"></div>
+        </div>
+        <div class="container mx-auto px-4 z-10 text-center">
+            <h1 class="text-[clamp(1.8rem,5vw,3.5rem)] font-bold text-white mb-6 text-shadow leading-tight">
+                【专业成长，就在TOP论坛】
+            </h1>
+            <a href="#download" class="inline-block bg-primary hover:bg-primary/90 text-white font-medium px-8 py-3 rounded-full transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                立即下载APP
+            </a>
+        </div>
+        <div class="absolute bottom-6 left-1/2 transform -translate-x-1/2 text-white animate-bounce">
+            <i class="fa fa-angle-down text-2xl"></i>
+        </div>
+    </section>
+
+    <!-- APP介绍 -->
+    <section id="intro" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center mb-12">
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold text-gray-800 mb-6">关于TOP论坛</h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-8"></div>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    「TOP论坛」APP是中领国际旗下国内寿险领域一站式、专业化、系统化的在线学习平台，引领每一位追求专业化经营的从业人员通过学习不断成长，从优秀到卓越，走向专业成功之路！
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+                <div class="bg-light p-8 rounded-xl text-center card-hover">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa fa-graduation-cap text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">专业课程</h3>
+                    <p class="text-gray-600">系统化的寿险培训课程，覆盖全职业发展路径</p>
+                </div>
+                
+                <div class="bg-light p-8 rounded-xl text-center card-hover">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa fa-users text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">专家讲师</h3>
+                    <p class="text-gray-600">行业顶尖专家团队，分享实战经验与专业知识</p>
+                </div>
+                
+                <div class="bg-light p-8 rounded-xl text-center card-hover">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa fa-line-chart text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">成长路径</h3>
+                    <p class="text-gray-600">从新人到精英，清晰规划你的职业发展道路</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 系统课程介绍 -->
+    <section id="courses" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold text-gray-800 mb-4">六大课程体系</h2>
+                <p class="text-xl text-gray-600 mb-6">覆盖全职业路径</p>
+                <div class="w-20 h-1 bg-primary mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 课程1 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md card-hover">
+                    <div class="h-48 overflow-hidden">
+                        <img src="http://app.toppps.com/app/2509/intra/uploader/20250904020136_GSx+J.png" 
+                             alt="卓越新人养成必修课程封面" 
+                             class="w-full h-full object-cover transition-transform duration-500 card-image">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">卓越新人养成必修课程</h3>
+                        <p class="text-gray-600">培育新人首年达成百件百万，从起步就卓越</p>
+                    </div>
+                </div>
+                
+                <!-- 课程2 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md card-hover">
+                    <div class="h-48 overflow-hidden">
+                        <img src="http://app.toppps.com/app/2509/intra/uploader/20250904020329_WezVA.png" 
+                             alt="行业精英成长进阶课程封面" 
+                             class="w-full h-full object-cover transition-transform duration-500 card-image">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">行业精英成长进阶课程</h3>
+                        <p class="text-gray-600">建立百万标保销售系统，走进中高端市场</p>
+                    </div>
+                </div>
+                
+                <!-- 课程3 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md card-hover">
+                    <div class="h-48 overflow-hidden">
+                        <img src="http://app.toppps.com/app/2509/intra/uploader/20250904020554_OSYan.png" 
+                             alt="走向未来的30个高端专题封面" 
+                             class="w-full h-full object-cover transition-transform duration-500 card-image">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">走向未来的30个高端专题</h3>
+                        <p class="text-gray-600">构建千万精英必备的"基本认知"与"六大核心能力"</p>
+                    </div>
+                </div>
+                
+                <!-- 课程4 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md card-hover">
+                    <div class="h-48 overflow-hidden">
+                        <img src="http://app.toppps.com/app/2509/intra/uploader/20250904020625_Zcymm.png" 
+                             alt="业务主任专题研修课程封面" 
+                             class="w-full h-full object-cover transition-transform duration-500 card-image">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">业务主任专题研修课程</h3>
+                        <p class="text-gray-600">突破观念与技能，奠定千万团队基础</p>
+                    </div>
+                </div>
+                
+                <!-- 课程5 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md card-hover">
+                    <div class="h-48 overflow-hidden">
+                        <img src="http://app.toppps.com/app/2509/intra/uploader/20250904020637_jG+dA.png" 
+                             alt="卓越经理人系列研修课程封面" 
+                             class="w-full h-full object-cover transition-transform duration-500 card-image">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">卓越经理人系列研修课程</h3>
+                        <p class="text-gray-600">打造世界级营业部，最系统的经营管理课程</p>
+                    </div>
+                </div>
+                
+                <!-- 课程6 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md card-hover">
+                    <div class="h-48 overflow-hidden">
+                        <img src="http://app.toppps.com/app/2509/intra/uploader/20250904020604_B2Nfn.png" 
+                             alt="市场洞察22个专题封面" 
+                             class="w-full h-full object-cover transition-transform duration-500 card-image">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">市场洞察22个专题</h3>
+                        <p class="text-gray-600">打造财富管理和财富传承领域值得信赖的专业智库</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 免费课程专区 -->
+    <section id="free-courses" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold text-gray-800 mb-4">免费课程专区</h2>
+                <p class="text-xl text-gray-600 mb-6">精选优质课程，助力专业成长</p>
+                <div class="w-20 h-1 bg-primary mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-5xl mx-auto">
+                <!-- 免费课程1 -->
+                <a href="http://go.plvideo.cn/front/video/view?vid=b8338e37435b618ef612dd1990fda397_b" target="_blank" class="block">
+                    <div class="bg-gray-50 rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all card-hover h-full flex flex-col">
+                        <div class="h-56 overflow-hidden relative">
+                            <img src="http://app.toppps.com/app/2509/intra/uploader/20250904021129_x9rhm.png" 
+                                 alt="《博士新谈保险热点话题》课程封面" 
+                                 class="w-full h-full object-cover transition-transform duration-500 card-image">
+                            <div class="absolute inset-0 bg-primary/80 opacity-0 hover:opacity-100 transition-opacity flex items-center justify-center">
+                                <div class="w-16 h-16 rounded-full bg-white flex items-center justify-center">
+                                    <i class="fa fa-play text-primary text-xl"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-6 flex-grow flex flex-col">
+                            <span class="inline-block bg-primary/10 text-primary text-sm font-medium px-3 py-1 rounded-full mb-4 self-start">免费课程</span>
+                            <h3 class="text-xl font-semibold mb-3">《博士新谈保险热点话题》</h3>
+                            <p class="text-gray-600 mb-4 flex items-center">
+                                <i class="fa fa-user-circle mr-2 text-primary"></i>
+                                郑荣禄博士
+                            </p>
+                            <p class="text-gray-600 mt-auto">围绕常见6大话题，讲清保险本质，树立正确认知</p>
+                        </div>
+                    </div>
+                </a>
+                
+                <!-- 免费课程2 -->
+                <a href="http://go.plvideo.cn/front/video/view?vid=b8338e37435b618ef612dd1990fda397_b" target="_blank" class="block">
+                    <div class="bg-gray-50 rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all card-hover h-full flex flex-col">
+                        <div class="h-56 overflow-hidden relative">
+                            <img src="http://app.toppps.com/app/2509/intra/uploader/20250904021011_iGJbn.png" 
+                                 alt="《赢者思维——职业选择与人生》课程封面" 
+                                 class="w-full h-full object-cover transition-transform duration-500 card-image">
+                            <div class="absolute inset-0 bg-primary/80 opacity-0 hover:opacity-100 transition-opacity flex items-center justify-center">
+                                <div class="w-16 h-16 rounded-full bg-white flex items-center justify-center">
+                                    <i class="fa fa-play text-primary text-xl"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-6 flex-grow flex flex-col">
+                            <span class="inline-block bg-primary/10 text-primary text-sm font-medium px-3 py-1 rounded-full mb-4 self-start">免费课程</span>
+                            <h3 class="text-xl font-semibold mb-3">《赢者思维——职业选择与人生》</h3>
+                            <p class="text-gray-600 mb-4 flex items-center">
+                                <i class="fa fa-user-circle mr-2 text-primary"></i>
+                                郑荣禄博士
+                            </p>
+                            <p class="text-gray-600 mt-auto">避免做"低品质的勤奋者"，正确选择成就卓越人生</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 下载引导区 -->
+    <section id="download" class="py-20 bg-primary relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute inset-0 bg-[url('http://app.toppps.com/app/2509/intra/uploader/20250904020526_fJzcw.png')] bg-cover bg-center"></div>
+        </div>
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="max-w-4xl mx-auto bg-white rounded-2xl shadow-2xl overflow-hidden">
+                <div class="grid grid-cols-1 md:grid-cols-2">
+                    <div class="p-8 md:p-12 flex flex-col justify-center">
+                        <h2 class="text-[clamp(1.5rem,3vw,2rem)] font-bold text-gray-800 mb-4">下载TOP论坛APP</h2>
+                        <p class="text-gray-600 mb-8">随时随地学习专业课程，开启你的寿险职业生涯成长之路</p>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-center p-4 border border-gray-200 rounded-lg hover:border-primary transition-colors">
+                                <i class="fa fa-mobile text-3xl text-primary mr-4"></i>
+                                <div>
+                                    <h3 class="font-medium">移动设备</h3>
+                                    <p class="text-sm text-gray-500">扫描二维码下载APP</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center p-4 border border-gray-200 rounded-lg hover:border-primary transition-colors">
+                                <i class="fa fa-tablet text-2xl text-primary mr-4"></i>
+                                <div>
+                                    <h3 class="font-medium">平板设备</h3>
+                                    <p class="text-sm text-gray-500">同样支持，学习更舒适</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-light p-8 flex items-center justify-center">
+                        <div class="bg-white p-4 rounded-lg shadow-md">
+                            <img src="http://app.toppps.com/app/2509/intra/uploader/20250904021259_Einp+.png" 
+                                 alt="TOP论坛APP下载二维码" 
+                                 class="w-64 h-64 object-contain mx-auto">
+                            <p class="text-center text-sm text-gray-600 mt-4">扫码下载APP</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center">
+                        <img src="http://app.toppps.com/app/2509/intra/uploader/20250904020511_M2Hv2.png" alt="TOP论坛logo" class="h-10">
+                        <span class="ml-3 text-xl font-bold">TOP论坛</span>
+                    </div>
+                    <p class="text-gray-400 mt-2">寿险领域专业在线学习平台</p>
+                </div>
+                
+                <div class="text-center md:text-right">
+                    <p class="text-gray-400">© 2025 中领国际 TOP论坛 版权所有</p>
+                    <p class="text-gray-500 text-sm mt-2">专业成长，就在TOP论坛</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // 视差滚动效果
+        document.addEventListener('DOMContentLoaded', function() {
+            // 视差滚动效果
+            window.addEventListener('scroll', function() {
+                const parallaxElements = document.querySelectorAll('[data-parallax]');
+                parallaxElements.forEach(element => {
+                    const scrollPosition = window.pageYOffset;
+                    element.style.transform = `translateY(${scrollPosition * 0.4}px)`;
+                });
+                
+                // 导航栏滚动效果
+                const header = document.querySelector('header');
+                if (window.scrollY > 50) {
+                    header.classList.add('py-2', 'shadow');
+                    header.classList.remove('py-3');
+                } else {
+                    header.classList.add('py-3');
+                    header.classList.remove('py-2', 'shadow');
+                }
+            });
+            
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
